@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background: #4a0080;
+  padding: 1vh 3vw;
+  display: inline-block; 
+  width: 100vw;
+}
+
+.logo {
+  display: inline-block;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  vertical-align: middle;
+  width: 20vw;
+}
+
+.nav-links {
+  display: inline-block;
+  vertical-align: middle;
+  width: 55vw;
+  text-align: center;
+}
+
+.nav-links a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  margin: 0 1.5vw;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+  color: #f0c0ff;
+}
+
+.user-name {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  vertical-align: middle;
+  text-align: right;
+  width: 15vw;
+}
+
+
+.hero {
+  width: 100vw;
+  height: 94vh; 
+  background: #f9f0ff;
+}
+
+.hero-left {
+  display: inline-block;
+  vertical-align: middle;
+  width: 48vw;
+  height: 94vh;
+  padding: 10vh 4vw;
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  color: #4a0080;
+  margin-bottom: 2vh;
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 4vh;
+  line-height: 1.6;
+}
+
+.hero-left button {
+  background: #4a0080;
+  color: white;
+  border: none;
+  padding: 1.5vh 3vw;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero-left button:hover {
+  background: #6a00b0;
+}
+
+.hero-right {
+  display: inline-block;
+  vertical-align: middle;
+  width: 48vw;
+  height: 94vh;
+  padding: 5vh 2vw;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
